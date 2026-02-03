@@ -24,7 +24,7 @@ rgpt-stream = { path = "crates/rgpt-stream" }
 libserver = { git = "https://github.com/JackDyre/libserver", rev = "c7aa03a" }
 
 async-openai = "0.28.0"
-bytes = "1.10.0"
+bytes = "1.11.1"
 chrono = "0.4.39"
 diesel = { version = "2.2.6", features = ["chrono", "postgres"] }
 diesel-async = { version = "0.5.2", features = ["postgres"] }
